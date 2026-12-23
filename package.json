@@ -1,5 +1,6 @@
 {
   "name": "corn",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@11.4.0",
