@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 # corn
 
 以 [Claude Code 桌面端](https://claude.com/claude-code)设计风格打造的待办清单应用。
